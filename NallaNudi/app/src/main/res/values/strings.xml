@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Nalla Nudi</string>
+    <string name="search_hint">Search technical term (e.g. Cube)</string>
+    <string name="search_button">Search Meaning</string>
+    <string name="categories_header">Explore Categories</string>
+    <string name="start_learning_title">Start Learning</string>
+    <string name="start_learning_desc">Search a technical term to see its Kannada meaning and explanation.</string>
+    <string name="featured_term">💡 Featured Term</string>
+    <string name="recent_words">Recent Words</string>
+    <string name="tap_to_learn">Tap to learn more →</string>
+    <string name="kannada_meaning_label">KANNADA MEANING</string>
+    <string name="simple_explanation_label">SIMPLE EXPLANATION</string>
+    <string name="content_description_search_icon">Search Icon</string>
+    <string name="content_description_speak">Pronounce Word</string>
+    <string name="content_description_favorite">Toggle My List</string>
+    <string name="back_to_home">Back to Home</string>
+    <string name="my_list">My List</string>
+    <string name="my_list_header">My Study List</string>
+    <string name="start_revision">Start Revision</string>
+    <string name="flip_card">Tap to Flip</string>
+    <string name="next_card">Next</string>
+    <string name="prev_card">Previous</string>
+    <string name="empty_my_list">Your list is empty. Add words to start revising!</string>
+    <string name="revision_mode">Revision Mode</string>
+    <string name="word_details">Word Details</string>
+    <string name="search_history">Search History</string>
+    <string name="all_technical_terms">All Technical Terms</string>
+    <string name="category_terms">%1$s Terms</string>
+    <string name="flashcard_counter">%1$d / %2$d</string>
+    <string name="my_list_empty_title">My List is Empty</string>
+    <string name="exit_revision">Exit Revision</string>
+</resources>
